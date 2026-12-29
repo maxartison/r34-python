@@ -1,0 +1,5 @@
+python-dotenv==1.2.5
+pydoll-python==3.0.1
+google-api-python-client==2.204.1
+google-auth==2.63.7
+google-auth-oauthlib==1.6.0
